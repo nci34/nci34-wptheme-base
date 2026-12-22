@@ -1,0 +1,9 @@
+{
+    "version": "1.6.1",
+    "requires": "6.4",
+    "requires_php": "7.4",
+    "sha256": "8f682f2ce5ddf519977a2b133f8ddc99d53f44e0ae562dd49c91231e70e1281a",
+    "package": "https://nci34.github.io/nci34-wptheme-base/nci34-wptheme-base-1.6.1.zip",
+    "url": "https://nci34.github.io/nci34-wptheme-base/nouveautes.html",
+    "signature": "+Sj4Nf94Sfogq6rM5E6bC236mKUy2xNJzWOTx83272+se3+kGkFVJNAbNaDznoisM6Pt1LMV7gBdJitIcEv9BA=="
+}
